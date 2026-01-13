@@ -129,4 +129,5 @@ streamlit run streamlit_app/app.py
 📬 Contact
 
 Author: Viswamugi
-GitHub: https://github.com/viswamugidatascientist
+
+GitHub: https://github.com/ViswamugiPM
